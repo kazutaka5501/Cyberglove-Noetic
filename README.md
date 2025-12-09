@@ -15,7 +15,7 @@ Tested environment:
 
 ---
 
-## 🚀 Features
+## 🚀Features
 
 - ✔️ **USB type & Bluetooth type fully supported**
 - ✔️ Real-time CyberGlove → ROS joint states streaming
@@ -24,33 +24,10 @@ Tested environment:
 - ✔️ Compatible with LEAP Hand teleoperation pipelines
 - ✔️ Extendable C++/Python hybrid architecture
 
----
-
-## 📦 Repository Structure
-
-Cyberglove-Noetic/
-│
-├── include/
-├── libcyberglove/
-├── libpugixml/
-├── model/
-│
-├── src/
-│ └── cyberglove_node.cpp
-│
-├── scripts/
-│ └── example_reader.py
-│
-├── launch/
-│ └── cyberglove.launch
-│
-├── CMakeLists.txt
-└── package.xml
-
 
 ---
 
-## 🔧 Installation
+## Installation
 
 ```bash
 cd ~/catkin_ws/src
