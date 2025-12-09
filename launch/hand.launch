@@ -1,0 +1,8 @@
+<launch>
+	<arg name="model" />
+    	<param name="side" type="string" value="right" />
+        <param name="robot_description" command="cat /home/pipe/catkin_ws/src/glove_publisher/allegro_hand_description_right.urdf" />
+        <node name="robot_state_publisher" pkg="robot_state_publisher" type="state_publisher" />
+	<node name="rviz" pkg="rviz" type="rviz" args="-d $(find glove_publisher)/config.rviz" required="true" />
+</launch>
+

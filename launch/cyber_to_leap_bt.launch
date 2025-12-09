@@ -1,0 +1,9 @@
+<launch>
+    <!-- CyberGlove launch -->
+    <include file="$(find cyberglove)/launch/glovebt.launch" />
+
+    <!-- CyberGlove → LEAP Hand teleop -->
+    <node pkg="cyberglove" type="cyber_to_leap.py" name="cyber_to_leap" output="screen"/>
+    
+</launch>
+

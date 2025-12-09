@@ -1,0 +1,16 @@
+<launch>
+    <arg name="model" />
+    <param name="side" type="string" value="right" />
+    <param name="tty" type="string" value="/dev/ttyUSB0" />
+    <param name="baud" type="int" value="115200" />
+
+    <!-- キャリブレーションファイル -->
+    <param name="calibFile" type="string" value="$(find cyberglove)/model/calib.xml" />
+
+    <!-- URDFファイル -->
+    <param name="robot_description" command="cat $(find cyberglove)/model/allegro_hand_description_right.urdf" />
+
+    <!-- ノード (実行ファイルは cyberglove) -->
+    <node name="glove_publisher" pkg="cyberglove" type="cyberglove" output="screen"/>
+</launch>
+

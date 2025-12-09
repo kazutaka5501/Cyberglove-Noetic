@@ -1,0 +1,5 @@
+FILE(GLOB SRC_FILES *.c*)
+FILE(GLOB HDR_FILES *.h*)
+
+ADD_LIBRARY(libcyberglove SHARED ${SRC_FILES} ${HDR_FILES} )
+

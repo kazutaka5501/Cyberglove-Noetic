@@ -1,0 +1,126 @@
+<cyberglove side="left">
+	<pretransform>
+		<rotation value="0.5 0.5 0.5 0.5"/>
+		<translation value="0 0 0"/>
+	</pretransform>
+	<joint name="ThuRot">
+		<calib offset="-0.1896" gain="4.3098 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"/>
+	</joint>
+	<joint name="ThuMPJ">
+		<calib offset="-0.6347" gain="1.6168 1.5159 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"/>
+	</joint>
+	<joint name="ThuIJ">
+		<calib offset="-1.2156" gain="0 0 3.5647 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"/>
+	</joint>
+	<joint name="ThuAb">
+		<calib offset="2.9881" gain="-1.1725 0 0 -4.1225 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"/>
+	</joint>
+	<joint name="IndMPJ">
+		<calib offset="-1.1893" gain="0 0 0 0 3.23097 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"/>
+	</joint>
+	<joint name="IndPIJ">
+		<calib offset="-0.6963" gain="0 0 0 0 0 3.12462 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"/>
+	</joint>
+	<joint name="IndDIJ">
+		<calib offset="-1.5889" gain="0 0 0 0 0 0 5.0242 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"/>
+	</joint>
+	<joint name="MidMPJ">
+		<calib offset="-1.2555" gain="0 0 0 0 0 0 0 3.761 0 0 0 0 0 0 0 0 0 0 0 0 0 0"/>
+	</joint>
+	<joint name="MidPIJ">
+		<calib offset="-0.7318" gain="0 0 0 0 0 0 0 0 3.20797 0 0 0 0 0 0 0 0 0 0 0 0 0"/>
+	</joint>
+	<joint name="MidDIJ">
+		<calib offset="-1.1535" gain="0 0 0 0 0 0 0 0 0 3.79636 0 0 0 0 0 0 0 0 0 0 0 0"/>
+	</joint>
+	<joint name="Mid-Ind">
+		<calib offset="1.02217" gain="0 0 0 0 0 0 0 0 0 0 -1.2491 0 0 0 0 0 0 0 0 0 0 0"/>
+	</joint>
+	<joint name="RinMPJ">
+		<calib offset="-1.205" gain="0 0 0 0 0 0 0 0 0 0 0 3.8567 0 0 0 0 0 0 0 0 0 0"/>
+	</joint>
+	<joint name="RinPIJ">
+		<calib offset="-0.4537" gain="0 0 0 0 0 0 0 0 0 0 0 0 3.07592 0 0 0 0 0 0 0 0 0"/>
+	</joint>
+	<joint name="RinDIJ">
+		<calib offset="-1.0083" gain="0 0 0 0 0 0 0 0 0 0 0 0 0 3.5236 0 0 0 0 0 0 0 0"/>
+	</joint>
+	<joint name="Rin-Mid">
+		<calib offset="1.04764" gain="0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1.5257 0 0 0 0 0 0 0"/>
+	</joint>
+	<joint name="PinMPJ">
+		<calib offset="-0.7651" gain="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3.3591 0 0 0 0 0 0"/>
+	</joint>
+	<joint name="PinPIJ">
+		<calib offset="-0.859" gain="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3.36058 0 0 0 0 0"/>
+	</joint>
+	<joint name="PinDIJ">
+		<calib offset="-0.6768" gain="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2.89789 0 0 0 0"/>
+	</joint>
+	<joint name="Pin-Rin">
+		<calib offset="1.06598" gain="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1.342 0 0 0"/>
+	</joint>
+</cyberglove>
+<cyberglove side="right">
+	<pretransform>
+		<rotation value="0.5 0.5 0.5 0.5"/>
+		<translation value="0 0 0"/>
+	</pretransform>
+	<joint name="ThuRot">
+		<calib offset="-2.0705" gain="5.572 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"/>
+	</joint>
+	<joint name="ThuMPJ">
+		<calib offset="-1.785" gain="2.3918 2.0143 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"/>
+	</joint>
+	<joint name="ThuIJ">
+		<calib offset="-1.182" gain="0 0 3.0568 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"/>
+	</joint>
+	<joint name="ThuAb">
+		<calib offset="5.3822" gain="-2.9562 0 0 -5.4624 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"/>
+	</joint>
+	<joint name="IndMPJ">
+		<calib offset="-1.48787" gain="0 0 0 0 3.2133 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"/>
+	</joint>
+	<joint name="IndPIJ">
+		<calib offset="-0.42267" gain="0 0 0 0 0 2.16875 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"/>
+	</joint>
+	<joint name="IndDIJ">
+		<calib offset="-0.71868" gain="0 0 0 0 0 0 2.55492 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"/>
+	</joint>
+	<joint name="MidMPJ">
+		<calib offset="-1.7526" gain="0 0 0 0 0 0 0 6.161 0 0 0 0 0 0 0 0 0 0 0 0 0 0"/>
+	</joint>
+	<joint name="MidPIJ">
+		<calib offset="-0.97033" gain="0 0 0 0 0 0 0 0 3.46799 0 0 0 0 0 0 0 0 0 0 0 0 0"/>
+	</joint>
+	<joint name="MidDIJ">
+		<calib offset="-0.8695" gain="0 0 0 0 0 0 0 0 0 3.49826 0 0 0 0 0 0 0 0 0 0 0 0"/>
+	</joint>
+	<joint name="Mid-Ind">
+		<calib offset="1.04075" gain="0 0 0 0 0 0 0 0 0 0 -1.55066 0 0 0 0 0 0 0 0 0 0 0"/>
+	</joint>
+	<joint name="RinMPJ">
+		<calib offset="-1.33761" gain="0 0 0 0 0 0 0 0 0 0 0 3.9056 0 0 0 0 0 0 0 0 0 0"/>
+	</joint>
+	<joint name="RinPIJ">
+		<calib offset="-0.44344" gain="0 0 0 0 0 0 0 0 0 0 0 0 2.96255 0 0 0 0 0 0 0 0 0"/>
+	</joint>
+	<joint name="RinDIJ">
+		<calib offset="-0.83435" gain="0 0 0 0 0 0 0 0 0 0 0 0 0 3.22297 0 0 0 0 0 0 0 0"/>
+	</joint>
+	<joint name="Rin-Mid">
+		<calib offset="0.88906" gain="0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1.42511 0 0 0 0 0 0 0"/>
+	</joint>
+	<joint name="PinMPJ">
+		<calib offset="-1.26823" gain="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3.1684 0 0 0 0 0 0"/>
+	</joint>
+	<joint name="PinPIJ">
+		<calib offset="-0.76524" gain="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3.26178 0 0 0 0 0"/>
+	</joint>
+	<joint name="PinDIJ">
+		<calib offset="-0.6597" gain="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2.51947 0 0 0 0"/>
+	</joint>
+	<joint name="Pin-Rin">
+		<calib offset="0.98301" gain="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.00614 0 0 0"/>
+	</joint>
+</cyberglove>
